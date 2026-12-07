@@ -55,7 +55,7 @@ p{margin:0}
 header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px 28px;padding:14px 5vw;background:rgba(11,31,37,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(42,85,96,.6)}
 header .logo img{height:30px;width:auto}
 header nav{display:flex;align-items:center;gap:8px 26px;margin-left:auto;font-size:15px}
-header nav a.nl{color:#CFE6E6;text-decoration:none}header nav a.nl:hover{color:#fff}
+header nav a.nl{color:#CFE6E6;text-decoration:none;white-space:nowrap}header nav a.nl:hover{color:#fff}
 header .btn{min-height:44px;padding:0 18px;border-radius:10px}
 .menu{display:none;margin-left:auto;background:transparent;border:1px solid var(--edge);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-family:var(--mono);font-size:13px}
 
@@ -200,13 +200,15 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   .acc .k{flex-basis:100%}
   .faq .acc{flex-wrap:nowrap}
 }
-@media (max-width:760px){
+@media (max-width:980px){
   .menu{display:inline-flex;align-items:center}
   header{flex-wrap:wrap}
   header nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:8px 0 4px}
   header nav.open{display:flex}
   header nav a.nl{padding:10px 0;width:100%}
   header .btn{margin-top:6px}
+}
+@media (max-width:760px){
   .wrap{padding:72px 6vw}
   .hero{padding:48px 6vw}
   .cards,.two{grid-template-columns:1fr}
@@ -230,6 +232,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
   <nav id="nav">
     <a class="nl" href="#what">What we do</a>
+    <a class="nl" href="#how">How it works</a>
     <a class="nl" href="#about">About</a>
     <a class="nl" href="#founders">Founders</a>
     <a class="nl" href="#faq">FAQ</a>
@@ -355,7 +358,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   </div>
 </section>
 
-<section class="wrap light">
+<section id="how" class="wrap light">
   <div class="reveal">
     <span class="eyebrow">HOW A PROJECT RUNS</span>
     <h2 style="margin-top:10px">No account managers. No surprises.</h2>
