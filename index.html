@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cordage Studio | AI agency and consultancy</title>
+<meta name="description" content="Cordage Studio finds where AI pays off in your business, then builds it: agents, automations and AI-powered software. Two senior founders in the Philippines and Vietnam.">
+<meta name="theme-color" content="#0B1F25">
+<meta property="og:title" content="Cordage Studio | AI that does real work in your business">
+<meta property="og:description" content="AI consulting, agents and automation, and AI-powered software. Book a free 30-minute AI review.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.cordagestudio.com/">
+<meta property="og:site_name" content="Cordage Studio">
+<meta property="og:image" content="https://www.cordagestudio.com/assets/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cordage Studio: AI that does real work in your business.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.cordagestudio.com/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1F25;--card:#0E262D;--deep:#12303A;--line:#234A53;--line2:#1D3F47;--edge:#2A5560;--teal:#028090;--lt:#1BA8AE;--mint:#02C39A;--mint2:#7EE8CF;--tx:#EAF4F3;--tx2:#B9D6D6;--tx3:#8FB2B3;--tx4:#6F9298;--paper:#F4FAF9;--mono:'Geist Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Geist,Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--mint2)}a:hover{color:#fff}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{margin:0;font-weight:600;color:#fff}
+h2{font-size:clamp(34px,4vw,54px);line-height:1.05;letter-spacing:-.035em}
+p{margin:0}
+.mono{font-family:var(--mono)}
+.eyebrow{font-family:var(--mono);font-size:13px;color:var(--mint);letter-spacing:.02em}
+.light .eyebrow{color:var(--teal)}
+.wrap{padding:100px 5vw}
+.light{background:var(--paper);color:var(--deep)}.light h2{color:var(--deep)}
+.alt{background:var(--card);border-top:1px solid var(--line2)}
+.grid{background-image:linear-gradient(rgba(126,232,207,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(126,232,207,.05) 1px,transparent 1px);background-size:44px 44px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--mint);color:var(--bg);text-decoration:none;font-weight:600;border:0;transition:transform .2s,box-shadow .2s}
+.btn:hover{color:var(--bg);transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(2,195,154,.7)}
+.ghost{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:12px;border:1px solid var(--edge);color:var(--tx);text-decoration:none;font-weight:500;transition:border-color .2s}
+.ghost:hover{border-color:var(--mint);color:#fff}
+.flow{stroke-dasharray:5 9;animation:dash .9s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(2,195,154,.55)}70%,100%{box-shadow:0 0 0 10px rgba(2,195,154,0)}}
+.cur{display:inline-block;width:8px;height:15px;background:var(--mint);vertical-align:-2px;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.lift{transition:transform .3s,border-color .3s,box-shadow .3s}.lift:hover{transform:translateY(-4px);border-color:var(--mint);box-shadow:0 24px 50px -24px rgba(0,0,0,.6)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+
+/* header */
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px 28px;padding:14px 5vw;background:rgba(11,31,37,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(42,85,96,.6)}
+header .logo img{height:30px;width:auto}
+header nav{display:flex;align-items:center;gap:8px 26px;margin-left:auto;font-size:15px}
+header nav a.nl{color:#CFE6E6;text-decoration:none}header nav a.nl:hover{color:#fff}
+header .btn{min-height:44px;padding:0 18px;border-radius:10px}
+.menu{display:none;margin-left:auto;background:transparent;border:1px solid var(--edge);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-family:var(--mono);font-size:13px}
+
+/* hero */
+.hero{padding:72px 5vw 64px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-l{flex:1 1 460px;display:flex;flex-direction:column;gap:24px}
+.status{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid var(--edge);border-radius:99px;font-family:var(--mono);font-size:13px;color:#CFE6E6}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.hero h1{font-size:clamp(42px,5.4vw,76px);line-height:1.02;letter-spacing:-.04em}
+.hero .lead{font-size:19px;color:var(--tx2);max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.ctas .btn,.ctas .ghost{min-height:54px}
+
+.map{flex:1 1 540px;min-width:0;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 50px 100px -50px rgba(2,195,154,.35);overflow:hidden}
+.map-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line2)}
+.map-top .lbl{font-family:var(--mono);font-size:13px;color:var(--tx3);margin-right:6px}
+.chip{min-height:34px;padding:4px 13px;border-radius:99px;font:13px var(--mono);border:1px solid var(--edge);background:transparent;color:var(--tx2);transition:all .2s}
+.chip:hover{color:#fff;border-color:var(--mint)}
+.chip[aria-pressed=true]{border-color:var(--mint);background:rgba(2,195,154,.14);color:var(--mint)}
+.stage{position:relative;aspect-ratio:560/290;margin:8px 12px 0}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.face{position:absolute;left:6.6%;width:11%;aspect-ratio:1;border-radius:50%;object-fit:cover}
+.face.a{top:13%;box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--mint)}
+.face.b{top:64%;box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--lt)}
+.tag{position:absolute;left:0;font-family:var(--mono);font-size:11px;color:var(--tx3)}
+.core{position:absolute;left:44%;top:39%;width:12%;aspect-ratio:1;border-radius:16px;background:var(--deep);border:1.5px solid var(--mint);display:grid;place-items:center;font-family:var(--mono);font-weight:600;color:var(--mint);font-size:clamp(12px,1.6vw,18px)}
+.tool{position:absolute;left:84%;height:28px;display:flex;align-items:center;padding:0 10px;border-radius:8px;font:12px var(--mono);white-space:nowrap;transition:all .3s;background:var(--deep);color:var(--tx3);border:1px solid var(--line)}
+.tool.on{background:var(--mint);color:var(--bg);font-weight:600;border-color:var(--mint)}
+.log{margin:8px 18px 0;padding:14px 16px;border-radius:12px;background:#0A1B20;font-family:var(--mono);font-size:13.5px;line-height:1.8;min-height:156px}
+.log .row{display:flex;justify-content:space-between;gap:12px}
+.log .t{color:#CFE6E6;white-space:pre-wrap}
+.pill{padding:0 8px;border-radius:99px;font-size:12px;white-space:nowrap;align-self:center;opacity:0;transition:opacity .3s}
+.pill.show{opacity:1}
+.pill.ok{background:rgba(2,195,154,.14);color:var(--mint)}
+.pill.rv{background:rgba(126,232,207,.12);color:var(--mint2)}
+.pill.hu{background:rgba(255,186,73,.16);color:#FFBA49}
+.note{padding:12px 18px 16px;font-size:12px;color:var(--tx4)}
+
+/* trust */
+.trust{padding:0 5vw 72px}
+.cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;border-radius:16px;overflow:hidden;background:var(--line2);border:1px solid var(--line2)}
+.cell{padding:22px 24px;background:var(--card)}
+.cell b{display:block;font-size:30px;font-weight:600;letter-spacing:-.03em;color:#fff}
+.cell span{color:var(--tx3);font-size:15px}
+.exp{margin:22px 0 0;font-family:var(--mono);font-size:13px;color:var(--tx4);text-align:center}
+
+/* calc */
+.calc{display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.calc-l{flex:1 1 420px;display:flex;flex-direction:column;gap:24px}
+.calc label{display:flex;flex-direction:column;gap:6px;font-weight:500}
+.calc label .mono{color:var(--teal)}
+input[type=range]{accent-color:var(--mint);width:100%;height:28px}
+.result{flex:1 1 380px;border-radius:24px;background:var(--card);color:#fff;padding:40px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.big{font-weight:600;font-size:clamp(68px,9vw,124px);line-height:1;letter-spacing:-.05em;margin-top:10px}
+.big small{font-size:.32em;color:var(--mint2);letter-spacing:0}
+.result p{font-size:18px;color:var(--tx2)}.result p b{color:#fff}
+.result .fine{font-size:14px;color:var(--tx3)}
+.result .btn{align-self:flex-start}
+
+/* accordions */
+.split{display:flex;flex-wrap:wrap;gap:48px}
+.split-l{flex:1 1 320px;display:flex;flex-direction:column;gap:16px}
+.split-r{flex:2 1 540px;border-top:1px solid var(--line)}
+.item{border-bottom:1px solid var(--line)}
+.acc{width:100%;display:flex;align-items:center;gap:18px;padding:22px 4px;border:0;background:transparent;color:#fff;text-align:left;font-weight:500;font-size:21px;min-height:72px;transition:background .2s}
+.acc:hover{background:rgba(255,255,255,.03)}
+.acc .k{font-family:var(--mono);font-size:13px;color:var(--mint);width:110px;flex:none}
+.acc .x{flex:1}
+.acc .s{font-family:var(--mono);color:var(--mint);font-size:20px}
+.panel{display:none;padding:0 4px 24px 132px;gap:10px 32px;flex-wrap:wrap}
+.item.open .panel{display:flex}
+.panel p{flex:2 1 300px;color:var(--tx2);font-size:17px}
+.panel span{flex:1 1 160px;font-family:var(--mono);font-size:13px;color:var(--mint2)}
+.faq .acc{font-size:19px;min-height:64px;justify-content:space-between}
+.faq .panel{padding:0 4px 22px}
+.faq .panel p{max-width:44em}
+
+/* about */
+.about{display:flex;flex-wrap:wrap;gap:56px}
+.about-l{flex:1 1 420px;display:flex;flex-direction:column;gap:22px}
+.about-l>p{font-size:18px;color:var(--tx2)}
+.mv{display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:16px;background:var(--deep);border:1px solid var(--line)}
+.mv .mono{font-size:12px;color:var(--mint2)}.mv p{margin-top:4px}
+.cards{flex:1 1 420px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:center}
+.card{padding:24px;border-radius:16px;border:1px solid var(--line);background:var(--bg)}
+.card .mono{color:var(--mint)}
+.card h3{margin:10px 0 6px;font-size:19px}
+.card p{color:var(--tx2);font-size:15px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:36px 0 14px}
+.step{text-align:left;min-height:84px;padding:16px 18px;border-radius:14px;border:1px solid #D5E6E4;background:#fff;color:var(--deep);transition:all .2s}
+.step:hover{border-color:var(--teal)}
+.step[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.step .mono{display:block;font-size:12px;opacity:.8}
+.step b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.bar{height:4px;border-radius:4px;background:#D5E6E4;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;width:25%;background:var(--mint);border-radius:4px;transition:width .4s}
+.steptext{font-size:20px;max-width:46em;min-height:3.2em}
+
+/* founders */
+.founders h2{margin:10px 0 40px;max-width:24ch}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.founder{padding:30px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.fhead{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.fhead img{width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--card),0 0 0 5px var(--mint)}
+.founder.b .fhead img{box-shadow:0 0 0 3px var(--card),0 0 0 5px var(--lt)}
+.fhead h3{font-size:28px;letter-spacing:-.02em}
+.fhead p{margin-top:4px;font-family:var(--mono);font-size:13px;color:var(--mint)}
+.founder>p{color:#D6E8E8}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{padding:4px 10px;border-radius:99px;border:1px solid var(--line);font-size:13px;color:var(--tx2)}
+.founder a{font-weight:500;align-self:flex-start}
+
+/* contact */
+.contact{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.contact-l{flex:1 1 340px;display:flex;flex-direction:column;gap:18px}
+.contact-l h2{font-size:clamp(36px,4.4vw,60px);line-height:1.04;letter-spacing:-.04em}
+.contact-l p{font-size:18px;color:var(--tx2)}
+.term{font-family:var(--mono);font-size:13px;color:var(--mint2);line-height:1.8}
+.form{flex:1 1 440px;min-width:0;padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:12px;color:var(--tx3)}
+.fld{width:100%;min-width:0;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--edge);background:var(--bg);color:#fff;font:16px Geist,sans-serif}
+textarea.fld{min-height:130px;padding:12px 14px;resize:vertical}
+.fld:focus{outline:none;border-color:var(--mint)}
+.send{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.send span,.formmsg{font-size:14px;color:var(--tx3)}
+.send .btn{font-family:inherit;font-size:16px;cursor:pointer}.send .btn:disabled{opacity:.6;cursor:default}
+.formmsg{margin:0}.formmsg:empty{display:none}.formmsg.ok{color:var(--mint2)}.formmsg.err{color:#FFB4A8}
+.hp{display:none}
+footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--tx3)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+
+@media (max-width:900px){
+  .cells{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr}
+  .panel{padding-left:4px}
+  .acc .k{width:auto}
+  .acc{flex-wrap:wrap;gap:4px 14px}
+  .acc .k{flex-basis:100%}
+  .faq .acc{flex-wrap:nowrap}
+}
+@media (max-width:760px){
+  .menu{display:inline-flex;align-items:center}
+  header{flex-wrap:wrap}
+  header nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:8px 0 4px}
+  header nav.open{display:flex}
+  header nav a.nl{padding:10px 0;width:100%}
+  header .btn{margin-top:6px}
+  .wrap{padding:72px 6vw}
+  .hero{padding:48px 6vw}
+  .cards,.two{grid-template-columns:1fr}
+  .tool{font-size:10px;padding:0 6px;height:22px;left:75%}
+  .cell{padding:18px}.cell b{font-size:24px}.cell span{font-size:14px}
+  .log{font-size:12px}
+  .tag{font-size:9px}
+  .result{padding:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .flow,.pulse,.cur{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top" aria-label="Cordage Studio home"><img src="assets/logo-white.svg" alt="Cordage Studio" width="180" height="30"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">menu</button>
+  <nav id="nav">
+    <a class="nl" href="#what">What we do</a>
+    <a class="nl" href="#about">About</a>
+    <a class="nl" href="#founders">Founders</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="btn" href="#hello">Book a free AI review</a>
+  </nav>
+</header>
+
+<main>
+<section id="top" class="hero grid">
+  <div class="hero-l">
+    <span class="status"><span class="dot pulse"></span>Taking new projects</span>
+    <h1>AI that does real work in your business.</h1>
+    <p class="lead">We find where AI pays off, then we build it: agents, automations and AI-powered software. Two senior founders, one in the Philippines and one in Vietnam, doing the work themselves. A person stays in charge of anything that matters.</p>
+    <div class="ctas">
+      <a class="btn" href="#hello">Book a free 30-minute AI review</a>
+      <a class="ghost" href="#calc">Estimate your time back</a>
+    </div>
+  </div>
+
+  <div class="map" aria-label="Example of how an AI agent connects to your tools">
+    <div class="map-top">
+      <span class="lbl">see it work:</span>
+      <button class="chip" type="button" data-use="0" aria-pressed="true">Support</button>
+      <button class="chip" type="button" data-use="1" aria-pressed="false">Documents</button>
+      <button class="chip" type="button" data-use="2" aria-pressed="false">Sales</button>
+      <button class="chip" type="button" data-use="3" aria-pressed="false">Reports</button>
+    </div>
+    <div class="stage">
+      <svg viewBox="0 0 560 290" aria-hidden="true">
+        <path d="M70 70 C 150 70, 160 210, 250 145" stroke="#02C39A" stroke-width="3" fill="none" opacity=".85"/>
+        <path d="M70 220 C 150 220, 160 80, 250 145" stroke="#1BA8AE" stroke-width="3" fill="none" opacity=".85"/>
+        <path class="wire" d="M300 145 C 380 145, 380 45, 470 45" stroke="#234A53" stroke-width="2.5" fill="none"/>
+        <path class="wire" d="M300 145 C 380 145, 380 112, 470 112" stroke="#234A53" stroke-width="2.5" fill="none"/>
+        <path class="wire" d="M300 145 C 380 145, 380 179, 470 179" stroke="#234A53" stroke-width="2.5" fill="none"/>
+        <path class="wire" d="M300 145 C 380 145, 380 246, 470 246" stroke="#234A53" stroke-width="2.5" fill="none"/>
+      </svg>
+      <img class="face a" src="assets/mici.jpg" alt="Mici Bruzola, Philippines" title="Mici, Philippines: runs your project">
+      <img class="face b" src="assets/steven.jpg" alt="Steven Nguyen, Vietnam" title="Steven, Vietnam: builds your AI">
+      <span class="tag" style="top:1%">PH · project</span>
+      <span class="tag" style="top:91%">VN · build</span>
+      <div class="core pulse">&gt;_</div>
+      <span class="tool" style="top:10.7%">Helpdesk</span>
+      <span class="tool" style="top:33.8%">Accounting</span>
+      <span class="tool" style="top:56.9%">CRM</span>
+      <span class="tool" style="top:80%">Reports</span>
+    </div>
+    <div class="log" id="log" aria-live="off"></div>
+    <div class="note">Example workflow for illustration. Every build is designed around your own tools.</div>
+  </div>
+</section>
+
+<section class="trust grid">
+  <div class="cells reveal">
+    <div class="cell"><b>25+ yrs</b><span>enterprise delivery and architecture, combined</span></div>
+    <div class="cell"><b>Fixed scope</b><span>in writing before any work starts</span></div>
+    <div class="cell"><b>0% markup</b><span>on AI and hosting costs</span></div>
+    <div class="cell"><b>You own it</b><span>code, logins and docs at handover</span></div>
+  </div>
+  <p class="exp">FOUNDERS' EXPERIENCE INCLUDES &nbsp; Citibank · Deltek · Asurion · Infor · FPT Software · NashTech · Pendragon · Bet Technology</p>
+</section>
+
+<section id="calc" class="wrap light">
+  <div class="calc">
+    <div class="calc-l reveal">
+      <span class="eyebrow">TRY IT</span>
+      <h2>How much time could AI give your team back?</h2>
+      <label>People on the team <span class="mono" id="vTeam">5</span><input id="team" type="range" min="1" max="50" value="5"></label>
+      <label>Hours each person spends on repetitive work, per week <span class="mono" id="vHours">6 hrs</span><input id="hours" type="range" min="1" max="25" value="6"></label>
+      <label>Share you think AI could take on <span class="mono" id="vShare">30%</span><input id="share" type="range" min="10" max="60" step="5" value="30"></label>
+    </div>
+    <div class="result reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--mint2)">TIME BACK EACH MONTH</span>
+        <div class="big"><span id="monthly">39</span><small> hrs</small></div>
+        <p style="margin-top:12px">About <b id="days">5 working days</b> a month, or <b id="yearly">468 hours</b> a year.</p>
+      </div>
+      <p class="fine">Your numbers, not our promise: hours per week x 4.33 weeks x the share you picked. On the free call we check which tasks really fit.</p>
+      <a class="btn" href="#hello">Check these numbers with us</a>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="wrap split">
+  <div class="split-l reveal">
+    <span class="eyebrow">WHAT WE DO</span>
+    <h2>Consulting when you need a plan. Building when you need it done.</h2>
+  </div>
+  <div class="split-r reveal" id="services">
+    <div class="item">
+      <button class="acc" type="button" aria-expanded="false"><span class="k">ADVISORY</span><span class="x">AI consulting</span><span class="s">+</span></button>
+      <div class="panel"><p>A short, fixed-fee review of how you work, with a straight answer on where AI will save time or money, and where it will not.</p><span>Fixed fee. No obligation to build with us.</span></div>
+    </div>
+    <div class="item open">
+      <button class="acc" type="button" aria-expanded="true"><span class="k">CORE</span><span class="x">AI agents and automation</span><span class="s">−</span></button>
+      <div class="panel"><p>Agents that answer customers, process documents and update your systems, connected to the tools you already pay for. A person stays in charge.</p><span>Fixed-scope pilot first.</span></div>
+    </div>
+    <div class="item">
+      <button class="acc" type="button" aria-expanded="false"><span class="k">PRODUCT</span><span class="x">AI-powered apps and software</span><span class="s">+</span></button>
+      <div class="panel"><p>Web apps, mobile apps and custom tools with AI built in from the start.</p><span>Paid in 3 milestones: 30%, 40%, 30%.</span></div>
+    </div>
+    <div class="item">
+      <button class="acc" type="button" aria-expanded="false"><span class="k">ANY INDUSTRY</span><span class="x">Retail, services, logistics and more</span><span class="s">+</span></button>
+      <div class="panel"><p>If your team repeats work or customers wait for answers, we can help: retail, professional services, logistics, education, property and more.</p><span>Start with the free 30-minute review.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap alt about">
+  <div class="about-l reveal">
+    <span class="eyebrow">ABOUT CORDAGE</span>
+    <h2>A small, senior studio that ships practical AI.</h2>
+    <p>Cordage Studio was founded in 2026 by Mici Bruzola and Steven Nguyen. The name comes from rope: separate strands twisted together are stronger than either alone. One of us keeps the project on track, the other builds it, and you talk to both.</p>
+    <div class="mv">
+      <div><span class="mono">OUR MISSION</span><p>Help businesses in any industry find where AI pays off, then build it, with a small senior team that moves faster and communicates better than a typical agency.</p></div>
+      <div><span class="mono">WHERE WE'RE GOING</span><p>To be the trusted AI partner for growing businesses across Southeast Asia and beyond.</p></div>
+    </div>
+  </div>
+  <div class="cards reveal">
+    <div class="card lift"><div class="mono">&gt;_</div><h3>Senior people only</h3><p>No juniors learning on your project, no hand-offs.</p></div>
+    <div class="card lift"><div class="mono">&gt;_</div><h3>Straight answers</h3><p>If AI won't pay off for a task, we say so.</p></div>
+    <div class="card lift"><div class="mono">&gt;_</div><h3>A person stays in charge</h3><p>Refunds, contracts and odd cases go to a human to approve.</p></div>
+    <div class="card lift"><div class="mono">&gt;_</div><h3>One hour apart</h3><p>Philippines and Vietnam, working live in English.</p></div>
+  </div>
+</section>
+
+<section class="wrap light">
+  <div class="reveal">
+    <span class="eyebrow">HOW A PROJECT RUNS</span>
+    <h2 style="margin-top:10px">No account managers. No surprises.</h2>
+  </div>
+  <div class="steps reveal" id="steps">
+    <button class="step" type="button" aria-pressed="true"><span class="mono">Day 1</span><b>A real conversation</b></button>
+    <button class="step" type="button" aria-pressed="false"><span class="mono">Week 1</span><b>Scope in writing</b></button>
+    <button class="step" type="button" aria-pressed="false"><span class="mono">Every week</span><b>You see it working</b></button>
+    <button class="step" type="button" aria-pressed="false"><span class="mono">Handover</span><b>It is yours</b></button>
+  </div>
+  <div class="bar"><i id="bar"></i></div>
+  <p class="steptext" id="steptext" aria-live="polite">30 minutes on a call. You walk us through how your team works; we point out where AI could help, and where it won't. No pitch deck.</p>
+</section>
+
+<section id="founders" class="wrap founders">
+  <div class="reveal">
+    <span class="eyebrow">THE TWO STRANDS</span>
+    <h2>12 years landing enterprise projects. 13 years designing the systems they run on.</h2>
+  </div>
+  <div class="fgrid">
+    <article class="founder lift reveal">
+      <div class="fhead">
+        <img src="assets/mici.jpg" alt="Mici Bruzola" width="112" height="112" loading="lazy">
+        <div><h3>Mici Bruzola</h3><p>CO-FOUNDER AND CEO · PHILIPPINES</p></div>
+      </div>
+      <p>12+ years in enterprise IT, from global network support at Citibank to cloud operations at Deltek and data platform DevOps at Asurion. Owns strategy, client relationships and every project from first call to handover.</p>
+      <div class="badges"><span>AIM Postgraduate Certificate, Project Management</span><span>Professional Scrum Master I</span></div>
+      <a href="https://www.linkedin.com/in/micibruzola" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+    </article>
+    <article class="founder b lift reveal">
+      <div class="fhead">
+        <img src="assets/steven.jpg" alt="Steven Nguyen" width="112" height="112" loading="lazy">
+        <div><h3>Steven Nguyen</h3><p>CO-FOUNDER AND CTO · VIETNAM</p></div>
+      </div>
+      <p>Solution architect with 13+ years building high-availability platforms. Chief Architect at Capability Value Marketplace (CVM), a platform where AI agents are listed, priced and traded. Before that, FPT Software, NashTech, Pendragon and Bet Technology.</p>
+      <div class="badges"><span>Agentic AI systems</span><span>Cloud-native infrastructure</span><span>Payments integration</span></div>
+      <a href="https://www.linkedin.com/in/steven-nguyen-040866b3/" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+    </article>
+  </div>
+</section>
+
+<section id="faq" class="wrap alt split faq">
+  <div class="split-l reveal">
+    <span class="eyebrow">FAQ</span>
+    <h2>Questions people ask before they hire us.</h2>
+  </div>
+  <div class="split-r reveal" id="faqs">
+    <div class="item open"><button class="acc" type="button" aria-expanded="true"><span>What does it cost?</span><span class="s">−</span></button><div class="panel"><p>The first 30-minute review is free. Consulting is a fixed fee. Builds start with a fixed-scope pilot, then milestone payments of 30%, 40% and 30%. AI and hosting costs are passed on at cost. You get a written quote before anything starts.</p></div></div>
+    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Do we need our own tech team?</span><span class="s">+</span></button><div class="panel"><p>No. We build it, connect it to your tools, hand over the code, logins and documentation, and show your team how to use it.</p></div></div>
+    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>What if AI isn't right for us?</span><span class="s">+</span></button><div class="panel"><p>Then we'll tell you on the first call. A straight no is better than a project that doesn't pay off.</p></div></div>
+    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Will the AI make decisions on its own?</span><span class="s">+</span></button><div class="panel"><p>Only the ones you agree to. Anything sensitive, like refunds, contracts or unusual cases, goes to a person to approve.</p></div></div>
+    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Who owns what you build?</span><span class="s">+</span></button><div class="panel"><p>You do. At handover you get the code, the logins and the documentation.</p></div></div>
+    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Where are you based?</span><span class="s">+</span></button><div class="panel"><p>The Philippines (UTC+8) and Vietnam (UTC+7), one hour apart. We work live in English with clients anywhere.</p></div></div>
+  </div>
+</section>
+
+<section id="hello" class="wrap grid contact">
+  <div class="contact-l reveal">
+    <h2>Got work AI should be doing? Tell us.</h2>
+    <p>We reply within two business days, from a real person. The first 30-minute review is free, and there's no obligation.</p>
+    <p>Or write to <a href="mailto:hello@cordagestudio.com" style="font-weight:600">hello@cordagestudio.com</a></p>
+    <div class="term">$ cordage --status<br>Taking new projects.<br>$ <span class="cur"></span></div>
+  </div>
+  <form class="form reveal" id="mailform">
+    <div class="two">
+      <label>NAME<input class="fld" id="fName" autocomplete="name"></label>
+      <label>COMPANY AND INDUSTRY<input class="fld" id="fCompany" autocomplete="organization"></label>
+    </div>
+    <label>YOUR EMAIL<input class="fld" id="fEmail" type="email" autocomplete="email" required></label>
+    <label>WHAT TAKES UP TOO MUCH OF YOUR TEAM'S TIME?<textarea class="fld" id="fMsg" required></textarea></label>
+    <div class="send">
+      <button class="btn" id="sendBtn" type="submit">Book my free AI review &#8594;</button>
+      <span id="sendNote">Opens your email app with this filled in, plus your calculator numbers.</span>
+    </div>
+    <input class="hp" id="fTrap" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="formmsg" id="formMsg" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <span>&copy; <span id="yr">2026</span> Cordage Studio. Philippines and Vietnam.</span>
+  <span class="mono">hello@cordagestudio.com</span>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $('#yr').textContent=new Date().getFullYear();
+
+  // mobile menu
+  var menu=$('.menu'), nav=$('#nav');
+  menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'close':'menu'});
+  $$('#nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='menu'})});
+
+  // system map
+  var U=[
+    [['> customer: "where is my order?"',''],['  agent checks the order system','done'],['  agent replies with tracking link','sent'],['> refund over your limit','to a person']],
+    [['> 12 supplier invoices arrive',''],['  agent reads and checks each one','done'],['  enters them into accounting','done'],['> 1 invoice does not match the PO','to a person']],
+    [['> new website enquiry',''],['  agent qualifies the lead','done'],['  updates CRM, drafts follow-up','review'],['> large deal flagged for a founder','to a person']],
+    [['> 7:00 am, every weekday',''],['  agent pulls sales and stock','done'],['  writes a plain-English summary','sent'],['> unusual refund spike','to a person']]
+  ];
+  var chips=$$('.chip'), wires=$$('.wire'), tools=$$('.tool'), logEl=$('#log');
+  var use=0, tick=0, auto=true, rows=[];
+  function buildLog(){
+    logEl.innerHTML='';rows=U[use].map(function(r){
+      var row=document.createElement('div');row.className='row';
+      var t=document.createElement('span');t.className='t';
+      var p=document.createElement('span');p.className='pill '+(r[1]==='to a person'?'hu':r[1]==='review'?'rv':'ok');p.textContent=r[1];
+      row.appendChild(t);row.appendChild(p);logEl.appendChild(row);return {t:t,p:p,text:r[0],st:r[1]};
+    });
+  }
+  function setUse(i){
+    use=i;tick=0;
+    chips.forEach(function(c,j){c.setAttribute('aria-pressed',j===i)});
+    wires.forEach(function(w,j){var on=j===i;w.classList.toggle('flow',on&&!reduce);w.setAttribute('stroke',on?'#02C39A':'#234A53')});
+    tools.forEach(function(t,j){t.classList.toggle('on',j===i)});
+    buildLog();
+    if(reduce)tick=999;
+    draw();
+  }
+  function draw(){
+    var budget=tick*2,last=0;
+    rows.forEach(function(r,i){
+      var shown=Math.max(0,Math.min(r.text.length,budget));budget-=r.text.length+6;
+      r.t.textContent=r.text.slice(0,shown);
+      r.p.classList.toggle('show',!!r.st&&shown===r.text.length&&budget>-6);
+      if(shown)last=i;
+    });
+    var c=$('.cur',logEl);if(c)c.remove();
+    var cur=document.createElement('span');cur.className='cur';rows[last].t.appendChild(cur);
+  }
+  chips.forEach(function(c,i){c.addEventListener('click',function(){auto=false;setUse(i)})});
+  setUse(0);
+  var mapVisible=true;
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){mapVisible=e[0].isIntersecting}).observe($('.map'))}
+  setInterval(function(){
+    if(!mapVisible||document.hidden)return;
+    tick++;
+    if(auto&&tick>230){setUse((use+1)%4);return}
+    if(tick<=140)draw();
+  },30);
+
+  // calculator
+  var team=$('#team'),hours=$('#hours'),share=$('#share');
+  function fmt(n){return n.toLocaleString('en-US')}
+  function calc(){
+    var t=+team.value,h=+hours.value,s=+share.value,m=Math.round(t*h*4.33*s/100);
+    $('#vTeam').textContent=t;$('#vHours').textContent=h+' hrs';$('#vShare').textContent=s+'%';
+    $('#monthly').textContent=fmt(m);$('#days').textContent=fmt(Math.round(m/8))+' working days';$('#yearly').textContent=fmt(m*12)+' hours';
+    return m;
+  }
+  [team,hours,share].forEach(function(el){el.addEventListener('input',calc)});
+
+  // accordions (one open at a time per group)
+  function accordion(group){
+    var items=$$('.item',group);
+    items.forEach(function(it){
+      $('.acc',it).addEventListener('click',function(){
+        var was=it.classList.contains('open');
+        items.forEach(function(o){o.classList.remove('open');$('.acc',o).setAttribute('aria-expanded','false');$('.s',o).textContent='+'});
+        if(!was){it.classList.add('open');$('.acc',it).setAttribute('aria-expanded','true');$('.s',it).textContent='−'}
+      });
+    });
+  }
+  accordion($('#services'));accordion($('#faqs'));
+
+  // steps
+  var stepText=[
+    '30 minutes on a call. You walk us through how your team works; we point out where AI could help, and where it won’t. No pitch deck.',
+    'A plain plan: what AI will do, what it won’t, when, and for how much. Changes go through a simple change request, so nothing grows quietly.',
+    'A short demo of real progress every week, not a status report. You pay in three milestones: 30%, 40%, 30%.',
+    'Code, logins and documentation handed over, and your team shown how to use it. AI costs passed on at cost, never marked up.'
+  ];
+  var stepBtns=$$('.step');
+  stepBtns.forEach(function(b,i){b.addEventListener('click',function(){
+    stepBtns.forEach(function(o,j){o.setAttribute('aria-pressed',j===i)});
+    $('#bar').style.width=((i+1)*25)+'%';$('#steptext').textContent=stepText[i];
+  })});
+
+  // contact form
+  // Paste the Formspree form URL here, e.g. 'https://formspree.io/f/abcdwxyz'.
+  // While this is empty, the form opens the visitor's email app instead.
+  var FORM_ENDPOINT='';
+  var fN=$('#fName'),fC=$('#fCompany'),fE=$('#fEmail'),fM=$('#fMsg'),send=$('#sendBtn'),msg=$('#formMsg');
+  if(FORM_ENDPOINT)$('#sendNote').textContent='Goes straight to our inbox, with your calculator numbers.';
+  function subject(){return 'Free AI review'+(fC.value?' for '+fC.value:'')}
+  function numbers(){
+    var t=+team.value,h=+hours.value,s=+share.value,m=Math.round(t*h*4.33*s/100);
+    return t+' people, '+h+' hrs/week each on repetitive work, '+s+'% AI share = about '+m+' hrs/month';
+  }
+  function mailto(){
+    var body='Hi Mici and Steven,\n\nName: '+fN.value+'\nCompany: '+fC.value+'\nEmail: '+fE.value+'\n\nWhat takes up our time:\n'+fM.value+'\n\nFrom your calculator: '+numbers()+'.\n';
+    return 'mailto:hello@cordagestudio.com?subject='+encodeURIComponent(subject())+'&body='+encodeURIComponent(body);
+  }
+  function say(cls,text,link){
+    msg.className='formmsg '+cls;msg.textContent=text;
+    if(link){var a=document.createElement('a');a.href=mailto();a.textContent=link;msg.appendChild(a)}
+  }
+  $('#mailform').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!FORM_ENDPOINT){
+      window.location.href=mailto();
+      say('','Nothing opened? Write to hello@cordagestudio.com and we will reply.');
+      return;
+    }
+    var form=this;send.disabled=true;say('','Sending...');
+    fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({name:fN.value,company:fC.value,email:fE.value,message:fM.value,calculator:numbers(),_subject:subject(),_gotcha:$('#fTrap').value})
+    }).then(function(r){
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      form.reset();say('ok','Thank you. Your message is with us, and we reply within two business days.');
+    }).catch(function(){
+      say('err','Sorry, that did not send. Your text is still here. ','Email it to us instead');
+    }).then(function(){send.disabled=false});
+  });
+  calc();
+
+  // scroll reveal
+  var rv=$$('.reveal');
+  if(reduce||!('IntersectionObserver' in window)){rv.forEach(function(el){el.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});rv.forEach(function(el){io.observe(el)})}
+})();
+</script>
+</body>
+</html>
