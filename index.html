@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Cordage Studio website v2.2 (2026-12-07) -->
-<meta name="version" content="2.2">
+<!-- Cordage Studio website v2.3 (2026-12-09) -->
+<meta name="version" content="2.3">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cordage Studio | AI agency and consultancy</title>
 <meta name="description" content="Cordage Studio finds where AI pays off in your business, then builds it: agents, automations and AI-powered software. Two senior founders in the Philippines and Vietnam.">
@@ -218,6 +218,11 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
 .ghostish:hover{color:var(--bg);background:var(--mint)}
 .socials{display:flex;flex-wrap:wrap;gap:8px 20px;font-family:var(--mono);font-size:13px}
 .socials a{text-decoration:none}
+
+.socrow{display:flex;gap:10px;align-items:center}
+.soc{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:#CFE6E6!important;transition:all .2s}
+.soc svg{width:18px;height:18px;fill:currentColor}
+.soc:hover{border-color:var(--mint);color:var(--mint)!important;transform:translateY(-2px)}
 @media (max-width:900px){.ft-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.ft-grid{grid-template-columns:1fr}}
 @media (max-width:900px){
@@ -354,7 +359,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   <div class="split-r reveal" id="services">
     <div class="item">
       <button class="acc" type="button" aria-expanded="false"><span class="k">ADVISORY</span><span class="x">AI consulting</span><span class="s">+</span></button>
-      <div class="panel"><p>A short, fixed-fee review of how you work, with a straight answer on where AI will save time or money, and where it will not.</p><span>Fixed fee. No obligation to build with us.</span></div>
+      <div class="panel"><p>A short, fixed-fee review of how you work, with a straight answer on where AI will save time or money, and where it will not.</p><span>Fixed fee, paid upfront. No obligation to build with us.</span></div>
     </div>
     <div class="item open">
       <button class="acc" type="button" aria-expanded="true"><span class="k">CORE</span><span class="x">AI agents and automation</span><span class="s">−</span></button>
@@ -362,7 +367,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     </div>
     <div class="item">
       <button class="acc" type="button" aria-expanded="false"><span class="k">PRODUCT</span><span class="x">AI-powered apps and software</span><span class="s">+</span></button>
-      <div class="panel"><p>Web apps, mobile apps and custom tools with AI built in from the start.</p><span>Paid in 3 milestones: 30%, 40%, 30%.</span></div>
+      <div class="panel"><p>Web apps, mobile apps and custom tools with AI built in from the start.</p><span>Paid 50% to start, 30% at an agreed milestone, 20% on acceptance.</span></div>
     </div>
     <div class="item">
       <button class="acc" type="button" aria-expanded="false"><span class="k">ANY INDUSTRY</span><span class="x">Retail, services, logistics and more</span><span class="s">+</span></button>
@@ -437,7 +442,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     <h2>Questions people ask before they hire us.</h2>
   </div>
   <div class="split-r reveal" id="faqs">
-    <div class="item open"><button class="acc" type="button" aria-expanded="true"><span>What does it cost?</span><span class="s">−</span></button><div class="panel"><p>The first 30-minute review is free. Consulting is a fixed fee. Builds start with a fixed-scope pilot, then milestone payments of 30%, 40% and 30%. AI and hosting costs are passed on at cost. You get a written quote before anything starts.</p></div></div>
+    <div class="item open"><button class="acc" type="button" aria-expanded="true"><span>What does it cost?</span><span class="s">−</span></button><div class="panel"><p>The first 30-minute review is free. Consulting is a fixed fee, paid upfront. Builds are paid in stages: 50% to start, 30% when an agreed milestone is done, and 20% when you accept the work. Smaller builds are 50% to start and 50% on delivery. AI and hosting costs are passed on at cost. You get a written quote before anything starts.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Do we need our own tech team?</span><span class="s">+</span></button><div class="panel"><p>No. We build it, connect it to your tools, hand over the code, logins and documentation, and show your team how to use it.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>What if AI isn't right for us?</span><span class="s">+</span></button><div class="panel"><p>Then we'll tell you on the first call. A straight no is better than a project that doesn't pay off.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Will the AI make decisions on its own?</span><span class="s">+</span></button><div class="panel"><p>Only the ones you agree to. Anything sensitive, like refunds, contracts or unusual cases, goes to a person to approve.</p></div></div>
@@ -448,10 +453,10 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
 
 <section id="hello" class="wrap grid contact">
   <div class="contact-l reveal">
-    <h2>Got work AI should be doing? Tell us.</h2>
+    <h2>Got a problem slowing your team down? Tell us.</h2>
     <p>We reply within two business days, from a real person. The first 30-minute review is free, and there's no obligation.</p>
     <p>Or write to <a href="mailto:hello@cordagestudio.com" style="font-weight:600">hello@cordagestudio.com</a></p>
-    <div class="socials"><a href="https://www.linkedin.com/company/cordagestudio" target="_blank" rel="noopener">LinkedIn &#8599;</a><a href="https://www.instagram.com/cordagestudio/" target="_blank" rel="noopener">Instagram &#8599;</a><a href="https://x.com/cordagestudio" target="_blank" rel="noopener">X &#8599;</a></div>
+    <div class="socrow"><!-- Social icons: Font Awesome Free, CC BY 4.0, fontawesome.com --><a class="soc" href="https://www.linkedin.com/company/cordagestudio" target="_blank" rel="noopener" aria-label="Cordage Studio on LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a><a class="soc" href="https://www.instagram.com/cordagestudio/" target="_blank" rel="noopener" aria-label="Cordage Studio on Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a><a class="soc" href="https://x.com/cordagestudio" target="_blank" rel="noopener" aria-label="Cordage Studio on X" title="X"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></a></div>
     <div class="term">$ cordage --status<br>Taking new projects.<br>DTI BN No. 8655917<br>$ <span class="cur"></span></div>
   </div>
   <form class="form reveal" id="mailform">
@@ -486,10 +491,8 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
       <span class="ft-h">CONTACT</span>
       <a href="mailto:hello@cordagestudio.com">hello@cordagestudio.com</a>
       <span>Replies within two business days</span>
-      <span class="ft-h" style="margin-top:12px">FOLLOW</span>
-      <a href="https://www.linkedin.com/company/cordagestudio" target="_blank" rel="noopener">LinkedIn &#8599;</a>
-      <a href="https://www.instagram.com/cordagestudio/" target="_blank" rel="noopener">Instagram &#8599;</a>
-      <a href="https://x.com/cordagestudio" target="_blank" rel="noopener">X &#8599;</a>
+      <span class="ft-h" style="margin-top:14px">FOLLOW</span>
+      <div class="socrow"><!-- Social icons: Font Awesome Free, CC BY 4.0, fontawesome.com --><a class="soc" href="https://www.linkedin.com/company/cordagestudio" target="_blank" rel="noopener" aria-label="Cordage Studio on LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a><a class="soc" href="https://www.instagram.com/cordagestudio/" target="_blank" rel="noopener" aria-label="Cordage Studio on Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a><a class="soc" href="https://x.com/cordagestudio" target="_blank" rel="noopener" aria-label="Cordage Studio on X" title="X"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></a></div>
     </div>
     <div class="ft-reg">
       <span class="ft-h">REGISTERED BUSINESS</span>
@@ -593,7 +596,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   var stepText=[
     '30 minutes on a call. You walk us through how your team works; we point out where AI could help, and where it won’t. No pitch deck.',
     'A plain plan: what AI will do, what it won’t, when, and for how much. Changes go through a simple change request, so nothing grows quietly.',
-    'A short demo of real progress every week, not a status report. You pay in three milestones: 30%, 40%, 30%.',
+    'A short demo of real progress every week, not a status report. You pay in stages: 50% to start, 30% at an agreed milestone, 20% when you accept the work.',
     'Code, logins and documentation handed over, and your team shown how to use it. AI costs passed on at cost, never marked up.'
   ];
   var stepBtns=$$('.step');

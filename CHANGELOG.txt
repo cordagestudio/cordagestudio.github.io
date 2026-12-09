@@ -3,7 +3,17 @@ Version format: MAJOR.MINOR
 - MAJOR = a redesign
 - MINOR = changes and additions to the same design
 
-v2.2 (7 Dec 2026)  CURRENT
+v2.3 (9 Dec 2026)  CURRENT
+- Mici's founder photo redone: clean hair edges, gold wall removed at the hairline,
+  natural grain instead of an airbrushed look
+- Payment terms updated to match the approved pricing doc:
+  Advisory paid upfront; builds 50% to start, 30% at an agreed milestone,
+  20% on acceptance; smaller builds 50/50
+- Social links in the footer and contact section are now icon buttons
+  (LinkedIn, Instagram, X)
+- Contact headline changed to "Got a problem slowing your team down? Tell us."
+
+v2.2 (7 Dec 2026)
 - Added DTI registration: Cordage Information Technology Services, BN No. 8655917
   (trust strip, FAQ, contact section, footer)
 - New footer: site links, contact, social links, registered business card
