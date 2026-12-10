@@ -3,7 +3,46 @@ Version format: MAJOR.MINOR
 - MAJOR = a redesign
 - MINOR = changes and additions to the same design
 
-v2.3 (9 Dec 2026)  CURRENT
+v2.6 (10 Dec 2026)  CURRENT
+- New enquiry form, one question at a time (6 steps): need, industry,
+  team size, timing, message, then name, company, email and optional phone
+- Form sends straight to hello@ through Web3Forms once the access key is
+  added (search index.html for PASTE_WEB3FORMS_ACCESS_KEY); until then it
+  opens the visitor's email app with everything filled in
+- If sending fails, visitors get a link to email the enquiry instead
+- Privacy notice updated: phone number (optional), form answers, Web3Forms
+- Footer bottom redesigned: copyright and business details, project status,
+  Privacy notice and Back to top buttons, large wordmark; cleaner on phones
+- Fine print box removed; FAQ cost answer now says the signed agreement
+  sets the final terms
+- Primary domain kept as cordagestudio.com (no www) in links and previews
+- Form fields no longer overflow on narrow phones
+
+v2.5 (10 Dec 2026)
+Legal and accuracy fixes from the website legal check:
+- Ownership wording: clients own code, logins and docs once paid in full;
+  Cordage's pre-existing tools stay ours with a free licence to the client;
+  third-party services stay under their providers' terms
+  (trust strip, FAQ, How it works step 4)
+- Employer line relabelled "Where the founders have worked"
+- "Senior people only, no hand-offs" changed to "The founders do the work"
+- Footer disclaimer: website is general information, not an offer;
+  the signed agreement sets the terms
+- Privacy notice: Data Protection Officer named as the privacy contact,
+  Google Fonts removed, effective date 10 Dec 2026
+- Fonts now self-hosted (assets/fonts); no requests to Google
+- Footer: Registered Business column aligned with the other columns
+
+v2.4 (10 Dec 2026)
+- Founder bios rewritten to be more specific and client-focused
+  (Mici: project office built from scratch, telecom, FMCG and infrastructure
+  delivery, one point of contact; Steven: high-availability platforms,
+  chief architect on an AI agent marketplace)
+- Steven's current employer is no longer named
+- Removed Pendragon and Bet Technology from Steven's bio and the
+  founders' experience line
+
+v2.3 (9 Dec 2026)
 - Mici's founder photo redone: clean hair edges, gold wall removed at the hairline,
   natural grain instead of an airbrushed look
 - Payment terms updated to match the approved pricing doc:

@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Cordage Studio website v2.3 (2026-12-09) -->
-<meta name="version" content="2.3">
+<!-- Cordage Studio website v2.6 (2026-12-10) -->
+<meta name="version" content="2.6">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cordage Studio | AI agency and consultancy</title>
 <meta name="description" content="Cordage Studio finds where AI pays off in your business, then builds it: agents, automations and AI-powered software. Two senior founders in the Philippines and Vietnam.">
@@ -24,9 +24,17 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Geist;src:url(assets/fonts/geist-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(assets/fonts/geist-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Geist;src:url(assets/fonts/geist-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Geist;src:url(assets/fonts/geist-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url(assets/fonts/geist-mono-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url(assets/fonts/geist-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url(assets/fonts/geist-mono-600.woff2) format("woff2");font-weight:600;font-display:swap}
+</style>
+<link rel="preload" href="assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 :root{--bg:#0B1F25;--card:#0E262D;--deep:#12303A;--line:#234A53;--line2:#1D3F47;--edge:#2A5560;--teal:#028090;--lt:#1BA8AE;--mint:#02C39A;--mint2:#7EE8CF;--tx:#EAF4F3;--tx2:#B9D6D6;--tx3:#8FB2B3;--tx4:#6F9298;--paper:#F4FAF9;--mono:'Geist Mono',ui-monospace,monospace}
 *{box-sizing:border-box}
@@ -180,17 +188,14 @@ input[type=range]{accent-color:var(--mint);width:100%;height:28px}
 .contact-l h2{font-size:clamp(36px,4.4vw,60px);line-height:1.04;letter-spacing:-.04em}
 .contact-l p{font-size:18px;color:var(--tx2)}
 .term{font-family:var(--mono);font-size:13px;color:var(--mint2);line-height:1.8}
-.form{flex:1 1 440px;min-width:0;padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.form{flex:1 1 440px;padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .form label{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:12px;color:var(--tx3)}
 .fld{width:100%;min-width:0;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--edge);background:var(--bg);color:#fff;font:16px Geist,sans-serif}
 textarea.fld{min-height:130px;padding:12px 14px;resize:vertical}
 .fld:focus{outline:none;border-color:var(--mint)}
 .send{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.send span,.formmsg{font-size:14px;color:var(--tx3)}
-.send .btn{font-family:inherit;font-size:16px;cursor:pointer}.send .btn:disabled{opacity:.6;cursor:default}
-.formmsg{margin:0}.formmsg:empty{display:none}.formmsg.ok{color:var(--mint2)}.formmsg.err{color:#FFB4A8}
-.hp{display:none}
+.send span{font-size:14px;color:var(--tx3)}
 footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--tx3)}
 :focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 
@@ -201,11 +206,11 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
 .ft-brand p{color:var(--tx2);margin:6px 0 8px}
 .ft-h{font-family:var(--mono);font-size:12px;color:var(--mint);letter-spacing:.04em;margin-bottom:4px}
 .ft a:not(.btn){color:#CFE6E6;text-decoration:none}.ft a:not(.btn):hover{color:#fff}
-.ft-reg{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.ft-reg{padding:0;border:0;background:none}
 .ft-reg b{color:#fff;font-weight:600}
 .ft-reg a{color:var(--mint2)!important}
 .todo{color:#FFBA49;font-family:var(--mono);font-size:13px;border:1px dashed rgba(255,186,73,.5);padding:2px 8px;border-radius:6px}
-.ft-bottom{margin-top:40px;padding-top:20px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--tx4)}
+
 
 .form-side{flex:1 1 460px;display:flex;flex-direction:column;gap:18px}
 .form-side .form{flex:none}
@@ -223,6 +228,59 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
 .soc{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:#CFE6E6!important;transition:all .2s}
 .soc svg{width:18px;height:18px;fill:currentColor}
 .soc:hover{border-color:var(--mint);color:var(--mint)!important;transform:translateY(-2px)}
+.ft-bottom{margin-top:44px;padding-top:24px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 24px}
+.ft-id{display:flex;flex-direction:column;gap:6px}
+.ft-copy{color:#CFE6E6;font-size:14px}
+.ft-meta{font-size:12px;color:var(--tx4);letter-spacing:.02em;display:flex;flex-wrap:wrap;gap:4px 10px}
+.ft-meta i{font-style:normal;opacity:.6}
+.ft-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ft-status{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--tx3);padding:0 6px 0 2px}
+.ft-status .dot{width:7px;height:7px}
+.ft-pill{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:#CFE6E6!important;font-size:13px;text-decoration:none;transition:border-color .2s,color .2s}
+.ft-pill:hover{border-color:var(--mint);color:#fff!important}
+.ft-fine{margin-top:18px;display:flex;gap:16px;align-items:baseline;padding:14px 18px;border-radius:12px;background:rgba(255,255,255,.02);border:1px solid var(--line2)}
+.ft-fine-k{flex:none;font-size:11px;color:var(--mint);letter-spacing:.06em}
+.ft-fine p{margin:0;font-size:12.5px;line-height:1.6;color:var(--tx4)}
+.ft-word{margin:40px 0 -6px;font-family:var(--mono);font-weight:600;font-size:clamp(34px,9.4vw,150px);line-height:1.05;letter-spacing:-.05em;white-space:nowrap;overflow:hidden;padding-bottom:.04em;
+  background:linear-gradient(180deg,rgba(126,232,207,.16),rgba(126,232,207,0) 92%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.ft-word-mark{margin-right:.18em}
+@media (max-width:640px){
+  .ft-fine{flex-direction:column;gap:4px;padding:12px 14px}
+  .ft-fine p{font-size:12px}
+  .ft-meta{flex-direction:column;gap:4px}.ft-meta i{display:none}
+  .ft-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .ft-status{grid-column:1/-1;padding:0 0 4px}
+  .ft-pill{justify-content:center;min-height:46px;font-size:14px}
+}
+
+.qf [hidden]{display:none!important}
+.qf{flex:1 1 460px;min-width:0;padding:26px 28px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.qf-top{display:flex;justify-content:space-between;font-size:12px;color:var(--tx3)}
+.qf-bar{height:3px;border-radius:3px;background:var(--line2);overflow:hidden;margin-top:-6px}
+.qf-bar i{display:block;height:100%;width:16.7%;background:var(--mint);transition:width .35s}
+.qf-step h3{font-size:26px;letter-spacing:-.025em;line-height:1.15}
+.qf-sub{color:var(--tx3);font-size:14px;margin:6px 0 16px}
+.qf-opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{min-height:46px;padding:10px 16px;border-radius:12px;border:1px solid var(--edge);background:var(--bg);color:var(--tx);font-size:15px;text-align:left;transition:all .15s}
+.opt:hover{border-color:var(--mint)}
+.opt[aria-pressed=true]{background:rgba(2,195,154,.14);border-color:var(--mint);color:#fff}
+.opt[aria-pressed=true]:before{content:"\2713  ";color:var(--mint);font-weight:600}
+.qf-step textarea{width:100%;min-height:130px}
+.qf-step .two label{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:12px;color:var(--tx3)}
+.qf-sum{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--bg);border:1px dashed var(--line);font-family:var(--mono);font-size:12.5px;line-height:1.8;color:var(--tx2)}
+.qf-sum b{color:var(--mint2);font-weight:500}
+.qf-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:4px}
+.qf-back{background:none;border:0;color:var(--tx3);font-size:15px;min-height:44px;padding:0 4px}
+.qf-back:hover{color:#fff}.qf-back[disabled]{visibility:hidden}
+#qNext[disabled]{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.qf-note{font-size:13px;color:var(--tx4)}
+.qf-err{margin-top:12px;color:#FFBA49;font-size:14px}
+.qf-err a{color:#FFBA49}
+.qf-done{text-align:left;padding:10px 0}
+.qf-tick{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(2,195,154,.16);color:var(--mint);font-size:26px;margin-bottom:14px}
+.qf-step .two{gap:14px}
+#sendBtn[disabled]{opacity:.5;cursor:wait}
+
 @media (max-width:900px){.ft-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.ft-grid{grid-template-columns:1fr}}
 @media (max-width:900px){
@@ -324,10 +382,10 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     <div class="cell"><b>25+ yrs</b><span>enterprise delivery and architecture, combined</span></div>
     <div class="cell"><b>Fixed scope</b><span>in writing before any work starts</span></div>
     <div class="cell"><b>0% markup</b><span>on AI and hosting costs</span></div>
-    <div class="cell"><b>You own it</b><span>code, logins and docs at handover</span></div>
+    <div class="cell"><b>You own it</b><span>code, logins and docs, once paid in full</span></div>
   </div>
   <p class="exp" style="color:#8FB2B3">DTI-REGISTERED BUSINESS &nbsp; Cordage Information Technology Services · BN No. 8655917</p>
-  <p class="exp" style="margin-top:8px">FOUNDERS' EXPERIENCE INCLUDES &nbsp; Citibank · Deltek · Asurion · Infor · FPT Software · NashTech · Pendragon · Bet Technology</p>
+  <p class="exp" style="margin-top:8px">WHERE THE FOUNDERS HAVE WORKED &nbsp; Citibank · Deltek · Asurion · Infor · FPT Software · NashTech</p>
 </section>
 
 <section id="calc" class="wrap light">
@@ -387,7 +445,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     </div>
   </div>
   <div class="cards reveal">
-    <div class="card lift"><div class="mono">&gt;_</div><h3>Senior people only</h3><p>No juniors learning on your project, no hand-offs.</p></div>
+    <div class="card lift"><div class="mono">&gt;_</div><h3>The founders do the work</h3><p>No juniors learning on your project. We do the core work ourselves.</p></div>
     <div class="card lift"><div class="mono">&gt;_</div><h3>Straight answers</h3><p>If AI won't pay off for a task, we say so.</p></div>
     <div class="card lift"><div class="mono">&gt;_</div><h3>A person stays in charge</h3><p>Refunds, contracts and odd cases go to a human to approve.</p></div>
     <div class="card lift"><div class="mono">&gt;_</div><h3>One hour apart</h3><p>Philippines and Vietnam, working live in English.</p></div>
@@ -420,7 +478,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
         <img src="assets/mici.jpg" alt="Mici Bruzola" width="112" height="112" loading="lazy">
         <div><h3>Mici Bruzola</h3><p>CO-FOUNDER AND CEO · PHILIPPINES</p></div>
       </div>
-      <p>12+ years in enterprise IT, from global network support at Citibank to cloud operations at Deltek and data platform DevOps at Asurion. Owns strategy, client relationships and every project from first call to handover.</p>
+      <p>12+ years in enterprise IT, from global network support at Citibank to cloud operations at Deltek and data platform DevOps at Asurion. She has built a project office from scratch and led delivery for telecom, FMCG and infrastructure clients. At Cordage, she owns strategy, client relationships and every project from first call to handover. She is the person you call.</p>
       <div class="badges"><span>AIM Postgraduate Certificate, Project Management</span><span>Professional Scrum Master I</span></div>
       <a href="https://www.linkedin.com/in/micibruzola" target="_blank" rel="noopener">LinkedIn &#8599;</a>
     </article>
@@ -429,7 +487,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
         <img src="assets/steven.jpg" alt="Steven Nguyen" width="112" height="112" loading="lazy">
         <div><h3>Steven Nguyen</h3><p>CO-FOUNDER AND CTO · VIETNAM</p></div>
       </div>
-      <p>Solution architect with 13+ years building high-availability platforms. Chief Architect at Capability Value Marketplace (CVM), a platform where AI agents are listed, priced and traded. Before that, FPT Software, NashTech, Pendragon and Bet Technology.</p>
+      <p>Designs and builds your AI. 13+ years as a solution architect on high-availability platforms, including at FPT Software and NashTech. Today he is a chief architect on an AI agent marketplace, designing systems that run AI agents in production.</p>
       <div class="badges"><span>Agentic AI systems</span><span>Cloud-native infrastructure</span><span>Payments integration</span></div>
       <a href="https://www.linkedin.com/in/steven-nguyen-040866b3/" target="_blank" rel="noopener">LinkedIn &#8599;</a>
     </article>
@@ -442,11 +500,11 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     <h2>Questions people ask before they hire us.</h2>
   </div>
   <div class="split-r reveal" id="faqs">
-    <div class="item open"><button class="acc" type="button" aria-expanded="true"><span>What does it cost?</span><span class="s">−</span></button><div class="panel"><p>The first 30-minute review is free. Consulting is a fixed fee, paid upfront. Builds are paid in stages: 50% to start, 30% when an agreed milestone is done, and 20% when you accept the work. Smaller builds are 50% to start and 50% on delivery. AI and hosting costs are passed on at cost. You get a written quote before anything starts.</p></div></div>
+    <div class="item open"><button class="acc" type="button" aria-expanded="true"><span>What does it cost?</span><span class="s">−</span></button><div class="panel"><p>The first 30-minute review is free. Consulting is a fixed fee, paid upfront. Builds are paid in stages: 50% to start, 30% when an agreed milestone is done, and 20% when you accept the work. Smaller builds are 50% to start and 50% on delivery. AI and hosting costs are passed on at cost. You get a written quote before anything starts, and the agreement we both sign sets the final terms.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Do we need our own tech team?</span><span class="s">+</span></button><div class="panel"><p>No. We build it, connect it to your tools, hand over the code, logins and documentation, and show your team how to use it.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>What if AI isn't right for us?</span><span class="s">+</span></button><div class="panel"><p>Then we'll tell you on the first call. A straight no is better than a project that doesn't pay off.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Will the AI make decisions on its own?</span><span class="s">+</span></button><div class="panel"><p>Only the ones you agree to. Anything sensitive, like refunds, contracts or unusual cases, goes to a person to approve.</p></div></div>
-    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Who owns what you build?</span><span class="s">+</span></button><div class="panel"><p>You do. At handover you get the code, the logins and the documentation.</p></div></div>
+    <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Who owns what you build?</span><span class="s">+</span></button><div class="panel"><p>You do, once the project is paid in full. You get the code, the logins and the documentation. Tools we built before your project stay ours, and you get a free licence to keep using them in what we built for you. Third-party services, like AI models and hosting, stay under their own providers&rsquo; terms.</p></div></div>
     <div class="item"><button class="acc" type="button" aria-expanded="false"><span>Where are you based, and are you registered?</span><span class="s">+</span></button><div class="panel"><p>The Philippines (UTC+8) and Vietnam (UTC+7), one hour apart. We work live in English with clients anywhere. Cordage Studio is the trade name of Cordage Information Technology Services, registered with the Philippine Department of Trade and Industry (DTI Business Name No. 8655917).</p></div></div>
   </div>
 </section>
@@ -459,20 +517,86 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     <div class="socrow"><!-- Social icons: Font Awesome Free, CC BY 4.0, fontawesome.com --><a class="soc" href="https://www.linkedin.com/company/cordagestudio" target="_blank" rel="noopener" aria-label="Cordage Studio on LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a><a class="soc" href="https://www.instagram.com/cordagestudio/" target="_blank" rel="noopener" aria-label="Cordage Studio on Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a><a class="soc" href="https://x.com/cordagestudio" target="_blank" rel="noopener" aria-label="Cordage Studio on X" title="X"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></a></div>
     <div class="term">$ cordage --status<br>Taking new projects.<br>DTI BN No. 8655917<br>$ <span class="cur"></span></div>
   </div>
-  <form class="form reveal" id="mailform">
-    <div class="two">
-      <label>NAME<input class="fld" id="fName" autocomplete="name"></label>
-      <label>COMPANY AND INDUSTRY<input class="fld" id="fCompany" autocomplete="organization"></label>
+  <div class="qf reveal" id="qf" aria-live="polite">
+    <div class="qf-top"><span class="mono">ONE QUESTION AT A TIME</span><span class="mono" id="qfCount">1 / 6</span></div>
+    <div class="qf-bar"><i id="qfBar"></i></div>
+
+    <div class="qf-step" data-step="0" data-type="multi" data-key="help">
+      <h3>What do you need help with?</h3><p class="qf-sub">Pick all that apply.</p>
+      <div class="qf-opts">
+        <button type="button" class="opt">Automate repetitive work</button>
+        <button type="button" class="opt">An AI agent for customers</button>
+        <button type="button" class="opt">Process documents and invoices</button>
+        <button type="button" class="opt">Build an app or software</button>
+        <button type="button" class="opt">AI advice and a plan</button>
+        <button type="button" class="opt">Not sure yet</button>
+      </div>
     </div>
-    <label>YOUR EMAIL<input class="fld" id="fEmail" type="email" autocomplete="email" required></label>
-    <label>WHAT TAKES UP TOO MUCH OF YOUR TEAM'S TIME?<textarea class="fld" id="fMsg" required></textarea></label>
-    <div class="send">
-      <button class="btn" id="sendBtn" type="submit">Book my free AI review &#8594;</button>
-      <span id="sendNote">Opens your email app with this filled in, plus your calculator numbers.</span>
+
+    <div class="qf-step" data-step="1" data-type="single" data-key="industry" hidden>
+      <h3>What industry are you in?</h3><p class="qf-sub">Pick one.</p>
+      <div class="qf-opts">
+        <button type="button" class="opt">Retail and e-commerce</button>
+        <button type="button" class="opt">Professional services</button>
+        <button type="button" class="opt">Logistics and distribution</button>
+        <button type="button" class="opt">Construction and property</button>
+        <button type="button" class="opt">Hospitality and resorts</button>
+        <button type="button" class="opt">Education</button>
+        <button type="button" class="opt">Something else</button>
+      </div>
     </div>
-    <input class="hp" id="fTrap" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <p class="formmsg" id="formMsg" role="status"></p>
-  </form>
+
+    <div class="qf-step" data-step="2" data-type="single" data-key="size" hidden>
+      <h3>How big is your team?</h3><p class="qf-sub">Pick one.</p>
+      <div class="qf-opts">
+        <button type="button" class="opt">1 to 10</button>
+        <button type="button" class="opt">11 to 50</button>
+        <button type="button" class="opt">51 to 200</button>
+        <button type="button" class="opt">More than 200</button>
+      </div>
+    </div>
+
+    <div class="qf-step" data-step="3" data-type="single" data-key="when" hidden>
+      <h3>When do you want to start?</h3><p class="qf-sub">Pick one.</p>
+      <div class="qf-opts">
+        <button type="button" class="opt">As soon as possible</button>
+        <button type="button" class="opt">In 1 to 3 months</button>
+        <button type="button" class="opt">In 3 to 6 months</button>
+        <button type="button" class="opt">Just exploring</button>
+      </div>
+    </div>
+
+    <div class="qf-step" data-step="4" data-type="text" data-key="msg" hidden>
+      <h3>What takes up too much of your team's time?</h3><p class="qf-sub">Optional. A sentence or two is plenty.</p>
+      <textarea class="fld" id="qMsg" aria-label="What takes up too much of your team's time?" placeholder="e.g. We type 200 supplier invoices into our system every month."></textarea>
+    </div>
+
+    <div class="qf-step" data-step="5" data-type="details" data-key="details" hidden>
+      <h3>How can we reach you?</h3><p class="qf-sub">We reply within two business days.</p>
+      <div class="two">
+        <label>YOUR NAME<input class="fld" id="qName" autocomplete="name" required></label>
+        <label>COMPANY<input class="fld" id="qCompany" autocomplete="organization"></label>
+        <label>EMAIL<input class="fld" id="qEmail" type="email" autocomplete="email" inputmode="email" required></label>
+        <label>PHONE (OPTIONAL)<input class="fld" id="qPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+63 9XX XXX XXXX"></label>
+      </div>
+      <input type="checkbox" id="qBot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <div class="qf-sum" id="qSum"></div>
+      <p class="qf-err" id="qErr" hidden></p>
+    </div>
+
+    <div class="qf-step qf-done" data-step="6" data-type="done" hidden>
+      <div class="qf-tick">&#10003;</div>
+      <h3 id="qDoneTitle">Thanks. We got it.</h3>
+      <p class="qf-sub">Mici or Steven will reply within two business days, from hello@cordagestudio.com. Keep an eye on your spam folder just in case.</p>
+    </div>
+
+    <div class="qf-nav">
+      <button type="button" class="qf-back" id="qBack">&#8592; Back</button>
+      <button type="button" class="btn" id="qNext">Continue</button>
+      <button type="button" class="btn" id="sendBtn" hidden>Book my free AI review &#8594;</button>
+    </div>
+    <p class="qf-note" id="qNote">Your answers go straight to our inbox. By sending, you agree we can contact you about your enquiry. See our <a href="privacy.html">privacy notice</a>.</p>
+  </div>
 </section>
 </main>
 
@@ -497,15 +621,23 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     <div class="ft-reg">
       <span class="ft-h">REGISTERED BUSINESS</span>
       <b>Cordage Information Technology Services</b>
-      <span>DTI Business Name No. <span class="mono" style="color:#fff">8655917</span></span>
+      <span style="white-space:nowrap">DTI Business Name No. <span class="mono" style="color:#fff">8655917</span></span>
       <span>Pasig City, Philippines</span>
       <a href="https://bnrs.dti.gov.ph/" target="_blank" rel="noopener">Verify on DTI BNRS &#8599;</a>
     </div>
   </div>
   <div class="ft-bottom">
-    <span>&copy; <span id="yr">2026</span> Cordage Information Technology Services. Cordage Studio is our trade name.</span>
-    <span><a href="privacy.html">Privacy notice</a> &nbsp;·&nbsp; <span class="mono">cordagestudio.com</span></span>
+    <div class="ft-id">
+      <span class="ft-copy">&copy; <span id="yr">2026</span> Cordage Information Technology Services</span>
+      <span class="ft-meta mono"><span>Trade name: Cordage Studio</span><i>/</i><span>DTI BN 8655917</span><i>/</i><span>Pasig City, PH</span></span>
+    </div>
+    <div class="ft-actions">
+      <span class="ft-status mono"><span class="dot pulse"></span>Taking new projects</span>
+      <a class="ft-pill" href="privacy.html">Privacy notice</a>
+      <a class="ft-pill" href="#top">Back to top &#8593;</a>
+    </div>
   </div>
+  <div class="ft-word" aria-hidden="true"><span class="ft-word-mark">&gt;_</span>cordage studio</div>
 </footer>
 
 <script>
@@ -575,7 +707,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     var t=+team.value,h=+hours.value,s=+share.value,m=Math.round(t*h*4.33*s/100);
     $('#vTeam').textContent=t;$('#vHours').textContent=h+' hrs';$('#vShare').textContent=s+'%';
     $('#monthly').textContent=fmt(m);$('#days').textContent=fmt(Math.round(m/8))+' working days';$('#yearly').textContent=fmt(m*12)+' hours';
-    return m;
+    mail();return m;
   }
   [team,hours,share].forEach(function(el){el.addEventListener('input',calc)});
 
@@ -597,7 +729,7 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     '30 minutes on a call. You walk us through how your team works; we point out where AI could help, and where it won’t. No pitch deck.',
     'A plain plan: what AI will do, what it won’t, when, and for how much. Changes go through a simple change request, so nothing grows quietly.',
     'A short demo of real progress every week, not a status report. You pay in stages: 50% to start, 30% at an agreed milestone, 20% when you accept the work.',
-    'Code, logins and documentation handed over, and your team shown how to use it. AI costs passed on at cost, never marked up.'
+    'Once the final payment is in, the code, logins and documentation are yours, and we show your team how to use it. AI costs passed on at cost, never marked up.'
   ];
   var stepBtns=$$('.step');
   stepBtns.forEach(function(b,i){b.addEventListener('click',function(){
@@ -605,43 +737,62 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
     $('#bar').style.width=((i+1)*25)+'%';$('#steptext').textContent=stepText[i];
   })});
 
-  // contact form
-  // Paste the Formspree form URL here, e.g. 'https://formspree.io/f/abcdwxyz'.
-  // While this is empty, the form opens the visitor's email app instead.
-  // When you set this, also update privacy.html: it says the form opens the visitor's email app.
-  var FORM_ENDPOINT='';
-  var fN=$('#fName'),fC=$('#fCompany'),fE=$('#fEmail'),fM=$('#fMsg'),send=$('#sendBtn'),msg=$('#formMsg');
-  if(FORM_ENDPOINT)$('#sendNote').textContent='Goes straight to our inbox, with your calculator numbers.';
-  function subject(){return 'Free AI review'+(fC.value?' for '+fC.value:'')}
-  function numbers(){
-    var t=+team.value,h=+hours.value,s=+share.value,m=Math.round(t*h*4.33*s/100);
-    return t+' people, '+h+' hrs/week each on repetitive work, '+s+'% AI share = about '+m+' hrs/month';
-  }
-  function mailto(){
-    var body='Hi Mici and Steven,\n\nName: '+fN.value+'\nCompany: '+fC.value+'\nEmail: '+fE.value+'\n\nWhat takes up our time:\n'+fM.value+'\n\nFrom your calculator: '+numbers()+'.\n';
-    return 'mailto:hello@cordagestudio.com?subject='+encodeURIComponent(subject())+'&body='+encodeURIComponent(body);
-  }
-  function say(cls,text,link){
-    msg.className='formmsg '+cls;msg.textContent=text;
-    if(link){var a=document.createElement('a');a.href=mailto();a.textContent=link;msg.appendChild(a)}
-  }
-  $('#mailform').addEventListener('submit',function(e){
-    e.preventDefault();
-    if(!FORM_ENDPOINT){
-      window.location.href=mailto();
-      say('','Nothing opened? Write to hello@cordagestudio.com and we will reply.');
-      return;
-    }
-    var form=this;send.disabled=true;say('','Sending...');
-    fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({name:fN.value,company:fC.value,email:fE.value,message:fM.value,calculator:numbers(),_subject:subject(),_gotcha:$('#fTrap').value})
-    }).then(function(r){
-      if(!r.ok)throw new Error('HTTP '+r.status);
-      form.reset();say('ok','Thank you. Your message is with us, and we reply within two business days.');
-    }).catch(function(){
-      say('err','Sorry, that did not send. Your text is still here. ','Email it to us instead');
-    }).then(function(){send.disabled=false});
+  // one-question-at-a-time enquiry, sent to hello@ through Web3Forms
+  // Paste the Web3Forms access key below (it is emailed to hello@ when you create it at web3forms.com).
+  var FORM_KEY='PASTE_WEB3FORMS_ACCESS_KEY';
+  var steps=$$('.qf-step'), Q=steps.length-1, cur=0, ans={help:[],industry:'',size:'',when:''};
+  var qNext=$('#qNext'), qBack=$('#qBack'), send=$('#sendBtn'), qMsg=$('#qMsg'), qName=$('#qName'), qCo=$('#qCompany'), qEmail=$('#qEmail'), qPhone=$('#qPhone'), qErr=$('#qErr');
+  steps.forEach(function(st){
+    var type=st.dataset.type, key=st.dataset.key;
+    $$('.opt',st).forEach(function(o){o.setAttribute('aria-pressed','false');o.addEventListener('click',function(){
+      if(type==='multi'){var on=o.getAttribute('aria-pressed')!=='true';o.setAttribute('aria-pressed',on);
+        ans[key]=$$('.opt',st).filter(function(x){return x.getAttribute('aria-pressed')==='true'}).map(function(x){return x.textContent});}
+      else{$$('.opt',st).forEach(function(x){x.setAttribute('aria-pressed','false')});o.setAttribute('aria-pressed','true');ans[key]=o.textContent;
+        setTimeout(function(){if(cur<Q-1)go(cur+1)},220);}
+      sync();
+    })});
   });
+  function emailOk(){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(qEmail.value.trim())}
+  function phoneOk(){var d=qPhone.value.replace(/[^0-9]/g,'').length;return d===0||d>=7}
+  function ok(){var st=steps[cur],k=st.dataset.key,t=st.dataset.type;
+    if(t==='multi')return ans[k].length>0; if(t==='single')return !!ans[k];
+    if(t==='details')return qName.value.trim().length>0&&emailOk()&&phoneOk(); return true;}
+  function sync(){qNext.disabled=!ok(); send.disabled=!ok();}
+  function go(n){steps[cur].hidden=true;cur=n;steps[cur].hidden=false;
+    var done=cur===Q;
+    $('#qfCount').textContent=done?'Sent':(cur+1)+' / '+Q; $('#qfBar').style.width=(done?100:(cur+1)/Q*100)+'%';
+    qBack.disabled=cur===0; qBack.hidden=done; var last=cur===Q-1; qNext.hidden=last||done; send.hidden=!last; $('#qNote').hidden=done;
+    if(last)summary(); sync();
+    var f=$('h3',steps[cur]); if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true})}}
+  function summary(){$('#qSum').innerHTML='<b>Need:</b> '+(ans.help.join(', ')||'-')+'<br><b>Industry:</b> '+(ans.industry||'-')+'<br><b>Team:</b> '+(ans.size||'-')+'<br><b>Start:</b> '+(ans.when||'-')}
+  qNext.addEventListener('click',function(){if(ok()&&cur<Q-1)go(cur+1)});
+  qBack.addEventListener('click',function(){if(cur>0)go(cur-1)});
+  function calcLine(){var t=+team.value,h=+hours.value,s=+share.value,m=Math.round(t*h*4.33*s/100);
+    return t+' people, '+h+' hrs/week each on repetitive work, '+s+'% AI share = about '+m+' hrs/month'}
+  function mailto(){
+    var body='Hi Mici and Steven,\n\nName: '+qName.value+'\nCompany: '+qCo.value+'\nEmail: '+qEmail.value+'\nPhone: '+qPhone.value+
+      '\n\nWhat we need help with: '+(ans.help.join(', ')||'-')+'\nIndustry: '+(ans.industry||'-')+'\nTeam size: '+(ans.size||'-')+'\nWhen we want to start: '+(ans.when||'-')+
+      '\n\nWhat takes up our time:\n'+(qMsg.value||'-')+'\n\nFrom your calculator: '+calcLine()+'.\n';
+    return 'mailto:hello@cordagestudio.com?subject='+encodeURIComponent('Free AI review'+(qCo.value?' for '+qCo.value:''))+'&body='+encodeURIComponent(body);
+  }
+  function fail(){qErr.hidden=false;qErr.innerHTML='That didn\u2019t send. Please <a href="'+mailto()+'">email it to us instead</a>, or write to hello@cordagestudio.com.';send.disabled=false;send.innerHTML='Try again &#8594;'}
+  send.addEventListener('click',function(){
+    if(!ok())return;
+    if($('#qBot').checked)return;
+    if(FORM_KEY.indexOf('PASTE_')===0){window.location.href=mailto();return}
+    send.disabled=true;send.textContent='Sending...';qErr.hidden=true;
+    var data={access_key:FORM_KEY,subject:'New AI review request'+(qCo.value?': '+qCo.value:''),from_name:'Cordage Studio website',
+      name:qName.value,email:qEmail.value,phone:qPhone.value||'-',company:qCo.value||'-',
+      need:ans.help.join(', ')||'-',industry:ans.industry||'-',team_size:ans.size||'-',start:ans.when||'-',
+      message:qMsg.value||'-',calculator:calcLine()};
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json()}).then(function(j){
+        if(j&&j.success){$('#qDoneTitle').textContent='Thanks, '+qName.value.trim().split(' ')[0]+'. We got it.';go(Q)}else fail()})
+      .catch(fail);
+  });
+  function mail(){}
+  [qMsg,qName,qCo,qEmail,qPhone].forEach(function(el){el.addEventListener('input',sync)});
+  qBack.disabled=true; sync();
   calc();
 
   // scroll reveal
