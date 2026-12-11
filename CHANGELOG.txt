@@ -3,7 +3,20 @@ Version format: MAJOR.MINOR
 - MAJOR = a redesign
 - MINOR = changes and additions to the same design
 
-v2.6 (10 Dec 2026)  CURRENT
+v2.7 (11 Dec 2026)  CURRENT
+- Hero system map redesigned: founder photos replaced by role icons
+  (project and client lead, architecture and build) in a centred team box;
+  glowing core with "Does the routine work. Sends exceptions to a person.";
+  tool cards with icons and a one-line purpose
+- Map scales with its own width (capped on wide screens), everything aligned
+  on one centre line; connectors end at card centres; no text on any line
+- Tool cards are clickable (play that example); PH and VN icons link to
+  Founders and brighten their strand on hover; connectors brighten softly
+  when a card is hovered
+- Phones show short labels (Project lead, Tech lead)
+- Font check: only Geist and Geist Mono are used
+
+v2.6 (10 Dec 2026)
 - New enquiry form, one question at a time (6 steps): need, industry,
   team size, timing, message, then name, company, email and optional phone
 - Form sends straight to hello@ through Web3Forms once the access key is
