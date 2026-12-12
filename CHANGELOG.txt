@@ -3,7 +3,15 @@ Version format: MAJOR.MINOR
 - MAJOR = a redesign
 - MINOR = changes and additions to the same design
 
-v2.8 (12 Dec 2026)  CURRENT
+v2.9 (12 Dec 2026)  CURRENT
+- Hero system map now animates the same on desktop and phone, including
+  phones with Reduce Motion turned on: text types out, the active
+  connector flows, the core glows, examples change about every 7 seconds
+- Section fade-ins and smooth scrolling still switch off with Reduce Motion
+- Full interaction check passed on desktop and phone (menu, map chips and
+  cards, hovers, calculator, steps, FAQ, enquiry form, back to top, links)
+
+v2.8 (12 Dec 2026)
 - Fixed: on phones with Reduce Motion turned on, the hero system map
   flicked between examples every split second and the text overlapped.
   Now each example shows in full straight away and holds for about

@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Cordage Studio website v2.8 (2026-12-12) -->
-<meta name="version" content="2.8">
+<!-- Cordage Studio website v2.9 (2026-12-12) -->
+<meta name="version" content="2.9">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cordage Studio | AI agency and consultancy</title>
 <meta name="description" content="Cordage Studio finds where AI pays off in your business, then builds it: agents, automations and AI-powered software. Two senior founders in the Philippines and Vietnam.">
@@ -342,7 +342,6 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .flow,.pulse,.cur{animation:none}
   .reveal{opacity:1;transform:none;transition:none}
 }
 </style>
@@ -709,13 +708,13 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   function setUse(i){
     use=i;tick=0;
     chips.forEach(function(c,j){c.setAttribute('aria-pressed',j===i)});
-    wires.forEach(function(w,j){var on=j===i;w.classList.toggle('flow',on&&!reduce);w.setAttribute('stroke',on?'#02C39A':'#234A53')});
+    wires.forEach(function(w,j){var on=j===i;w.classList.toggle('flow',on);w.setAttribute('stroke',on?'#02C39A':'#234A53')});
     tools.forEach(function(t,j){t.classList.toggle('on',j===i);t.setAttribute('aria-pressed',j===i)});
     buildLog();
     draw();
   }
   function draw(){
-    var budget=reduce?1e9:tick*2,last=0;
+    var budget=tick*2,last=0;
     rows.forEach(function(r,i){
       var shown=Math.max(0,Math.min(r.text.length,budget));budget-=r.text.length+6;
       r.t.textContent=r.text.slice(0,shown);
@@ -738,8 +737,8 @@ footer{padding:26px 5vw;border-top:1px solid var(--line2);display:flex;flex-wrap
   setInterval(function(){
     if(!mapVisible||document.hidden)return;
     tick++;
-    if(auto&&tick>(reduce?330:230)){setUse((use+1)%4);return}
-    if(!reduce&&tick<=140)draw();
+    if(auto&&tick>230){setUse((use+1)%4);return}
+    if(tick<=140)draw();
   },30);
 
   // calculator
