@@ -3,7 +3,14 @@ Version format: MAJOR.MINOR
 - MAJOR = a redesign
 - MINOR = changes and additions to the same design
 
-v2.7 (11 Dec 2026)  CURRENT
+v2.8 (12 Dec 2026)  CURRENT
+- Fixed: on phones with Reduce Motion turned on, the hero system map
+  flicked between examples every split second and the text overlapped.
+  Now each example shows in full straight away and holds for about
+  11 seconds before moving to the next. Tapping a chip still switches
+  at once. No change for phones without Reduce Motion.
+
+v2.7 (11 Dec 2026)
 - Hero system map redesigned: founder photos replaced by role icons
   (project and client lead, architecture and build) in a centred team box;
   glowing core with "Does the routine work. Sends exceptions to a person.";
